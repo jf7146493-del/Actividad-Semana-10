@@ -1,0 +1,10 @@
+Las dos tareas que haría primero son registrar una incidencia y consultar los reportes registrados.
+
+Las considero las más importantes porque primero es necesario que los ciudadanos puedan crear los reportes y luego que el equipo pueda visualizarlos para hacer seguimiento. Estas funciones son la base para que la plataforma pueda cumplir su objetivo de apoyar a la comunidad.
+
+Para mí, una tarea está "terminada" cuando cumple con lo que se pidió, funciona correctamente y está lista para ser utilizada sin presentar errores.
+
+Definición de terminado:
+- Funciona correctamente.
+- Fue probada y no presenta errores.
+- Quedó registrada en Git con su respectivo commit.
